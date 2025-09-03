@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Ruchika Portfolio Website</title>
+   <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+   <!-- Header Section -->
+   <section id="header">
+      <div class="container">
+         <nav>
+            <img src="image/logo.png" class="logo">
+            <ul id="sidemenu">
+               <li><a href="#header">Home</a></li>
+               <li><a href="#about">About</a></li>
+               <li><a href="#services">Services</a></li>
+               <li><a href="#projects">Projects</a></li>
+               <li><a href="#contact">contact</a></li>
+               <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+         </nav>
+         <div class="header-text">
+            <p>Ai/Ml | GenAi | Cloud Automation| Data Analyst</p>
+            <h1>Hi, I'm <span>Ruchika</span>.</h1>
+         </div>
+      </div>
+   </section>
+   <!--------about------->
+   <div id="about">
+      <div class="container">
+         <div class="row">
+            <div class="about-col-1">
+               <img src="image/user.jpg">
+            </div>
+            <div class="about-col-2">
+               <h1 class="sub-title">About Me</h1>
+               <p>I'm an AI and automation enthusiast passionate about building intelligent, scalable
+                  solutions. With hands-on experience in Python, GenAI, data analysis, and cloud
+                  automation, I turn ideas into impactful systems—from smart assistants to real-time
+                  analytics tools. I enjoy exploring new technologies, solving real-world problems, and
+                  continuously pushing the boundaries of what's possible.</p>
+
+               <div class="tab-titles">
+                  <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                  <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                  <p class="tab-links" onclick="opentab('education')">Education</p>
+               </div>
+               <div class="tab-contents active-tab" id="skills">
+                  <ul>
+                     <li><span>Languages & Tools:</span><br>Python, SQL, HTML, CSS</li>
+                     <li><span>AI & ML:</span><br>Prompt Engineering, OpenCV, OpenAI API</li>
+                     <li><span>Automation:</span><br>Automation Planning, Data analysing</li>
+                     <li><span>Cloud:</span><br>AWS, GOOGLE Cloud</li>
+                     <li><span>Soft Skills:</span><br>Communication, Teamwork, Problem Solving</li>
+                  </ul>
+               </div>
+               <div class="tab-contents" id="experience">
+                  <ul>
+                     <li><span>MAY 2024 - AUG 2024</span><br>Freelancer - Prompt Engineering & Automation at Outlier
+                     </li>
+                     <li><span>2023 - 2024</span><br>Memberships & Recognition in Google Developer Student Club - SDIET
+                     </li>
+               </div>
+               <div class="tab-contents" id="education">
+                  <ul>
+                     <li><span>2021 - 2022</span><br>12th (Science) -Percentage: 70% & 10th-Percentage: 82% from MODERN
+                        B.P. PUBLIC SCHOOL</li>
+                     <li><span>2022 - 2026</span><br>B.Tech - Computer Science Engineering from SATYUG DARSHAN INSTITUTE
+                        OF ENGINEERING & TECHNOLOGY,FARIDABAD</li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-----services----->
+   <div id="services">
+      <div class="container">
+         <h1 class="sub-title">My Services</h1>
+         <div class="services-list scroll-cards">
+            <div class="service-card">
+               <i class="fas fa-brain"></i>
+               <h2>AI & ML Development</h2>
+               <p>Building and training ML models, Generative AI tools (e.g., chatbots, content generators), computer
+                  vision (e.g., Road Lane Detection).</p>
+               <a href="#">learn more</a>
+            </div>
+
+            <div class="service-card">
+               <i class="fas fa-chart-bar"></i>
+               <h2>Data Analysis & Insights</h2>
+               <p>EDA, dashboards, and reporting using Python, Pandas, and tools from Google and Forage certifications.
+               </p>
+               <a href="#">learn more</a>
+            </div>
+
+            <div class="service-card">
+               <i class="fas fa-magic"></i>
+               <h2>Prompt Engineering & GenAI</h2>
+               <p>Prompt design for LLMs (ChatGPT, Gemini, Claude), building GenAI tools (e.g., Q&A bots, summarizers).
+               </p>
+               <a href="#">learn more</a>
+            </div>
+
+            <div class="service-card">
+               <i class="fas fa-cloud-upload-alt"></i>
+               <h2>Cloud Automation & Deployment</h2>
+               <p>Simple deployment of AI/ML models or web apps on AWS and Google Cloud.</p>
+               <a href="#">learn more</a>
+            </div>
+
+            <div class="service-card">
+               <i class="fas fa-laptop-code"></i>
+               <h2>Web Development</h2>
+               <p>Building responsive web applications using HTML, CSS, and JavaScript.</p>
+               <a href="#">learn more</a>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!------projects----->
+   <div id="projects">
+      <div class="container">
+         <h1 class="sub-title">My Work</h1>
+         <div class="work-list">
+            <div class="work">
+               <img src="image/work-1.png">
+               <div class="layer">
+                  <h3>Resume Builder Website</h3>
+                  <p>A responsive and customizable Resume Builder with multiple professional templates,
+                     built using HTML, CSS, and JavaScript</p>
+                  <a href="https://resumebuilderfr.netlify.app/"><i class="fas fa-external-link-alt"></i></a>
+               </div>
+            </div>
+            <div class="work">
+               <img src="image/work-2.png">
+               <div class="layer">
+                  <h3>Road Lane Detection</h3>
+                  <p>Real-time lane detection using Python and OpenCV with
+                     edge detection on road video input.</p>
+                  <a href="https://roadlane.netlify.app/"><i class="fas fa-external-link-alt"></i></a>
+               </div>
+            </div>
+            <div class="work">
+               <img src="image/work-3.png">
+               <div class="layer">
+                  <h3>Face Recognition Attendance System</h3>
+                  <p>Automated attendance system using
+                     face recognition with Python and OpenCV.</p>
+                  <a href="https://github.com/ruchiiikajaiswal/Face_recognition_Attendancesystem"><i class="fas fa-external-link-alt"></i></a>
+               </div>
+            </div>
+         </div>
+         <a href="#" class="btn">See more</a>
+      </div>
+   </div>
+   <!------contact----->
+   <div id="contact">
+      <div class="container">
+         <div class="row">
+            <div class="contact-left">
+               <h1 class="sub-title">Contact Me</h1>
+               <p>
+                  <a href="mailto:ruchikakuldeep7@gmail.com">
+                     <i class="fas fa-paper-plane" style="color: #dd3620;"></i>
+                  </a>
+                  <span class="email-text">ruchikakuldeep7@gmail.com</span>
+               </p>
+
+               <p><i class="fas fa-phone-square-alt"></i>8802115992</p>
+               <div class="social-icons">
+                  <a href="https://github.com/ruchiiikajaiswal"><i class="fab fa-github"></i></a>
+                  <a href="https://x.com/_ruchiiika"><i class="fab fa-twitter-square"></i></a>
+                  <a href="https://www.linkedin.com/in/ruchika-138098288/"><i class="fab fa-linkedin"></i></a>
+               </div>
+               <a href="image/CV.pdf" download class="btn btn2">Download Cv</a>
+            </div>
+            <div class="contact-right">
+               <form name="submit-to-google-sheet">
+                  <div class="form-row">
+                     <input type="text" name="Name" placeholder="Your Name" required>
+                     <input type="email" name="Email" placeholder="Your Email" required>
+                     <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                     <button type="submit" class="btn btn2">Submit</button>
+                  </div>
+               </form>
+               <span id="msg"></span>
+            </div>
+         </div>
+      </div>
+      <div class="copyright">
+         <p>Copyright © Ruchika. Made with <i class="fas fa-heart"></i></p>
+      </div>
+   </div>
+   <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+      function opentab(tabname) {
+         for (tablink of tablinks) {
+            tablink.classList.remove("active-link");
+         }
+         for (tabcontent of tabcontents) {
+            tabcontent.classList.remove("active-tab");
+         }
+         event.currentTarget.classList.add("active-link");
+         document.getElementById(tabname).classList.add("active-tab");
+      }
+   </script>
+   <script>
+      var sidemenu = document.getElementById("sidemenu");
+
+      function openmenu() {
+         sidemenu.style.right = "0";
+      }
+      function closemenu() {
+         sidemenu.style.right = "-200px";
+      }
+   </script>
+   <script>
+      const scriptURL = 'https://script.google.com/macros/s/AKfycbyf1X_exdtFmJTKrbIdeEjn6w1OVbNj4_msph_ehq27ZiFXDuXTeJtSKAoWlsp3eQu-vw/exec'
+      const form = document.forms['submit-to-google-sheet']
+      const msg = document.getElementById("msg")
+
+      form.addEventListener('submit', e => {
+         e.preventDefault()
+         fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+            .then(response => {
+               msg.innerHTML = "Message sent successfully!"
+               setTimeout(function () {
+                  msg.innerHTML = ""
+               }, 5000)
+               form.reset()
+            })
+            .catch(error => console.error('Error!', error.message))
+      })
+   </script>
+
+
+
+</body>
+
+</html>
